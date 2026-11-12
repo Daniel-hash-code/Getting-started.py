@@ -1,0 +1,22 @@
+print ("Hello")
+# string
+first_name = "Daniel"
+print(f"My name is {first_name}")
+
+#integer
+age = 19 
+print(f"I am {age} years old")
+
+#float
+height = 170.8
+print (f"I am {height} cm tall")
+
+#boolean
+is_student = True
+graduated = False
+if is_student:
+    print("I am a student")
+else:
+    print("I am not a student")
+
+print("I am studying Computer Science")
